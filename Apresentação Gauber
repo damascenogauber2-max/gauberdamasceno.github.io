@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Gauber Damasceno</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f9; color: #333; }
+    header { background: #1e3a8a; color: white; padding: 20px; text-align: center; }
+    section { max-width: 900px; margin: 20px auto; padding: 20px; background: white; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+    h1, h2 { color: #1e3a8a; }
+    ul { list-style: none; padding: 0; }
+    li { margin: 8px 0; }
+    a { color: #1e3a8a; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { text-align: center; padding: 15px; background: #1e3a8a; color: white; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>👋 Olá, eu sou o Gauber Damasceno</h1>
+    <p>Estudante de Gestão da Tecnologia da Informação | Futuro Profissional de TI</p>
+  </header>
+
+  <section>
+    <h2>Sobre mim</h2>
+    <p>
+      Moro em São Paulo - SP, estudo Gestão da Tecnologia da Informação (conclusão em 07/2027) e estou no 2º semestre.
+      Tenho disponibilidade total para estágio e sou uma pessoa proativa, responsável, pontual e sempre em busca de aprendizado.
+    </p>
+  </section>
+
+  <section>
+    <h2>Formação & Cursos</h2>
+    <ul>
+      <li>🎓 Gestão da Tecnologia da Informação – Centro Universitário Católico Ítalo Brasileiro (2025–2027)</li>
+      <li>☁️ AWS Cloud Practitioner Foundational – Senai (Concluído)</li>
+      <li>🌐 CCNA v7: Introduction to Networks – Senai (Em andamento)</li>
+      <li>🖧 Implantação de Redes Locais – Curso livre</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Habilidades Técnicas</h2>
+    <ul>
+      <li>💻 Sistemas Operacionais: Windows | Linux</li>
+      <li>🖧 Redes: Configuração e suporte físico/lógico</li>
+      <li>📊 Ferramentas: Pacote Office</li>
+      <li>☁️ Iniciando em: AWS Cloud | CCNA</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Projetos</h2>
+    <ul>
+      <li>☁️ <a href="aws/index.html">Exercícios AWS Cloud</a></li>
+      <li>🖧 <a href="redes/index.html">Configurações de Redes no Packet Tracer</a></li>
+      <li>🖥️ <a href="scripts/index.html">Scripts e automações simples</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Contato</h2>
+    <p>📱 (11) 99797-1203</p>
+    <p>💼 <a href="https://www.linkedin.com/in/gauber-damasceno-29a816275" target="_blank">LinkedIn</a></p>
+    <p>📧 gauberdamasceno@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>✨ Obrigado por visitar meu portfólio! Fique à vontade para acompanhar meus projetos.</p>
+  </footer>
+</body>
+</html>
